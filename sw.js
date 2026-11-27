@@ -8,7 +8,7 @@
 const PREFIJO = "tao-salud-";
 
 // <<GENERADO por scripts/actualizar_sw.py: no editar a mano
-const VERSION = "2963c42913";
+const VERSION = "cabfeb18ac";
 const ARCHIVOS = [
   "css/app.css",
   "datos/plan.enc",
